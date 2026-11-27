@@ -1,0 +1,13 @@
+users.json
+firebase_key.json
+__pycache__/
+
+complaints.json
+.streamlit/secrets.toml
+sessions.json
+
+
+global_audit.json
+
+evidence_vault/
+soc_report/
